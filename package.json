@@ -1,0 +1,18 @@
+{
+  "name": "client-research",
+  "version": "1.0.0",
+  "description": "AI-powered client research tool — generates pre-meeting research briefs",
+  "main": "research.ts",
+  "scripts": {
+    "research": "tsx research.ts"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.79.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "author": "",
+  "type": "commonjs"
+}
